@@ -1,0 +1,2073 @@
+{
+  "users": {
+    "user_demo_2027": {
+      "id": "user_demo_2027",
+      "nome": "Carlos Eduardo Bandeira",
+      "email": "demo@bandeiracontrol.com.br",
+      "passwordHash": "68a316f3894fe0ef0fabdd4c27f80518:8ff447c20ff1667c5eea424eac03718737cab7eced573bd1b18dd6e69da8f62947059b9ee0f47e520a2e6309a7628aa46d48d91f82641fe54cfd8385d4c1f19a",
+      "twoFactorEnabled": false,
+      "twoFactorSecret": "587AB0293840C03CD198",
+      "createdAt": "2026-12-01T16:38:01.650Z"
+    }
+  },
+  "workspaces": {
+    "user_demo_2027": {
+      "profile": {
+        "id": "user_demo_2027",
+        "nome": "Carlos Eduardo Bandeira",
+        "email": "demo@bandeiracontrol.com.br",
+        "fotoUrl": "/src/assets/images/avatar_carlos_bandeira_1796142465184.jpg",
+        "cpfOpcional": "000.000.000-00",
+        "estadoCivil": "Casado(a)",
+        "numeroDependentes": 1,
+        "anoFinanceiroPadrao": 2027,
+        "modoGestao": "familiar",
+        "twoFactorEnabled": false,
+        "sessionTimeoutMinutes": 30,
+        "lgpdConsentimentoEm": "2027-01-02T10:00:00.000Z",
+        "notificacoes": {
+          "vencimentos": true,
+          "limiteCartao": true,
+          "orcamento": true,
+          "impostos": true,
+          "irpfDocumentos": true,
+          "resumoMensal": true
+        }
+      },
+      "familyMembers": [
+        {
+          "id": "fam_carlos",
+          "nome": "Carlos Eduardo Bandeira",
+          "papel": "Titular",
+          "email": "demo@bandeiracontrol.com.br",
+          "rendaMensalReferencia": 9800
+        },
+        {
+          "id": "fam_mariana",
+          "nome": "Mariana Costa Bandeira",
+          "papel": "Cônjuge",
+          "email": "mariana.ficticio@exemplo.com.br",
+          "rendaMensalReferencia": 5400
+        },
+        {
+          "id": "fam_lucas",
+          "nome": "Lucas Costa Bandeira",
+          "papel": "Filho(a)"
+        }
+      ],
+      "dependents": [
+        {
+          "id": "dep_lucas",
+          "nome": "Lucas Costa Bandeira",
+          "parentesco": "Filho",
+          "dataNascimento": "2018-05-14",
+          "cpf": "000.111.222-33",
+          "incluirIrpf": true,
+          "observacoes": "Estudante do ensino fundamental"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "acc_azul",
+          "nome": "Conta Corrente Banco Azul",
+          "instituicao": "Banco Azul S.A.",
+          "tipo": "conta_corrente",
+          "saldoInicial": 9500,
+          "saldoAtual": 12840.5,
+          "cor": "#1D4ED8",
+          "ativa": true,
+          "titularId": "fam_carlos"
+        },
+        {
+          "id": "acc_reserva",
+          "nome": "Reserva Liquidez Diária",
+          "instituicao": "Banco Azul Invest",
+          "tipo": "investimento",
+          "saldoInicial": 38000,
+          "saldoAtual": 42500,
+          "cor": "#16A34A",
+          "ativa": true,
+          "titularId": "fam_carlos"
+        },
+        {
+          "id": "acc_digital",
+          "nome": "Carteira Digital Família",
+          "instituicao": "PagBrasil Digital",
+          "tipo": "carteira_digital",
+          "saldoInicial": 1400,
+          "saldoAtual": 1850,
+          "cor": "#2563EB",
+          "ativa": true,
+          "titularId": "fam_mariana"
+        },
+        {
+          "id": "acc_dinheiro",
+          "nome": "Dinheiro em Carteira",
+          "instituicao": "Espécie",
+          "tipo": "dinheiro",
+          "saldoInicial": 500,
+          "saldoAtual": 480,
+          "cor": "#64748B",
+          "ativa": true,
+          "titularId": "fam_carlos"
+        }
+      ],
+      "creditCards": [
+        {
+          "id": "card_platinum",
+          "nome": "Cartão Bandeira Platinum",
+          "instituicao": "Banco Azul S.A.",
+          "tipoCartao": "credito",
+          "bandeira": "Visa",
+          "ultimosDigitos": "4821",
+          "limiteTotal": 12000,
+          "diaFechamento": 18,
+          "diaVencimento": 25,
+          "contaPagamentoId": "acc_azul",
+          "cor": "#1E3A8A",
+          "ativo": true
+        },
+        {
+          "id": "card_familia",
+          "nome": "Cartão Mercado & Família",
+          "instituicao": "PagBrasil Digital",
+          "tipoCartao": "beneficios",
+          "bandeira": "Mastercard",
+          "ultimosDigitos": "9034",
+          "limiteTotal": 4500,
+          "diaFechamento": 10,
+          "diaVencimento": 17,
+          "contaPagamentoId": "acc_digital",
+          "cor": "#DC2626",
+          "ativo": true
+        }
+      ],
+      "assetsDebts": [
+        {
+          "id": "ast_apto",
+          "tipo": "bem",
+          "categoria": "imovel",
+          "nome": "Apartamento Residencial Bairro Jardim",
+          "valorAtual": 480000,
+          "dataAquisicao": "2022-08-10",
+          "observacoes": "Matrícula fictícia nº 45.210 — 2º Ofício",
+          "anoCalendario": 2027
+        },
+        {
+          "id": "ast_carro",
+          "tipo": "bem",
+          "categoria": "veiculo",
+          "nome": "Automóvel Sedan 2024 Flex",
+          "valorAtual": 92000,
+          "dataAquisicao": "2024-03-18",
+          "observacoes": "Tabela FIPE referência",
+          "anoCalendario": 2027
+        },
+        {
+          "id": "dbt_imovel",
+          "tipo": "divida",
+          "categoria": "financiamento",
+          "nome": "Financiamento Habitacional SFH",
+          "valorAtual": 215000,
+          "saldoDevedor": 215000,
+          "parcelaMensal": 2380,
+          "observacoes": "Saldo devedor atualizado 2027",
+          "anoCalendario": 2027
+        },
+        {
+          "id": "dbt_carro",
+          "tipo": "divida",
+          "categoria": "financiamento",
+          "nome": "CDC Veículo 24x",
+          "valorAtual": 24500,
+          "saldoDevedor": 24500,
+          "parcelaMensal": 1150,
+          "observacoes": "Restam 21 parcelas",
+          "anoCalendario": 2027
+        }
+      ],
+      "categories": [
+        {
+          "id": "cat_rec_salario",
+          "nome": "Salário",
+          "tipo": "receita",
+          "subcategorias": [
+            "Salário CLT",
+            "Adiantamento"
+          ],
+          "icone": "Wallet",
+          "cor": "#16A34A",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "regraFiscal": "Rendimentos tributáveis sujeitos à tabela progressiva",
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_extra",
+          "nome": "Renda extra",
+          "tipo": "receita",
+          "subcategorias": [
+            "Consultoria",
+            "Freelance"
+          ],
+          "icone": "Briefcase",
+          "cor": "#16A34A",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_bonus",
+          "nome": "Bonificações",
+          "tipo": "receita",
+          "subcategorias": [
+            "PLR",
+            "Prêmio"
+          ],
+          "icone": "Award",
+          "cor": "#16A34A",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_ferias",
+          "nome": "Férias",
+          "tipo": "receita",
+          "subcategorias": [
+            "Férias + 1/3"
+          ],
+          "icone": "Sun",
+          "cor": "#16A34A",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_13",
+          "nome": "Décimo terceiro",
+          "tipo": "receita",
+          "subcategorias": [
+            "1ª Parcela",
+            "2ª Parcela"
+          ],
+          "icone": "Gift",
+          "cor": "#16A34A",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_rend",
+          "nome": "Rendimentos de investimentos",
+          "tipo": "receita",
+          "subcategorias": [
+            "CDB",
+            "Tesouro Direto",
+            "Dividendos"
+          ],
+          "icone": "TrendingUp",
+          "cor": "#1D4ED8",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_aluguel",
+          "nome": "Aluguéis recebidos",
+          "tipo": "receita",
+          "subcategorias": [
+            "Imóvel Residencial"
+          ],
+          "icone": "Home",
+          "cor": "#16A34A",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_reembolso",
+          "nome": "Reembolsos",
+          "tipo": "receita",
+          "subcategorias": [
+            "Plano de Saúde",
+            "Empresa"
+          ],
+          "icone": "RotateCcw",
+          "cor": "#1D4ED8",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_venda",
+          "nome": "Venda de bens",
+          "tipo": "receita",
+          "subcategorias": [
+            "Veículo",
+            "Eletrônicos"
+          ],
+          "icone": "Tag",
+          "cor": "#16A34A",
+          "limiteMensal": 0,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_rec_outras",
+          "nome": "Outras receitas",
+          "tipo": "receita",
+          "subcategorias": [
+            "Diversos"
+          ],
+          "icone": "PlusCircle",
+          "cor": "#64748B",
+          "limiteMensal": 0,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_moradia",
+          "nome": "Moradia",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Condomínio",
+            "Energia",
+            "Água",
+            "Internet",
+            "Manutenção"
+          ],
+          "icone": "Home",
+          "cor": "#1D4ED8",
+          "limiteMensal": 3200,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_alimentacao",
+          "nome": "Alimentação",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Supermercado",
+            "Feira",
+            "Restaurantes"
+          ],
+          "icone": "ShoppingCart",
+          "cor": "#DC2626",
+          "limiteMensal": 2100,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_transporte",
+          "nome": "Transporte",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Combustível",
+            "Pedágio",
+            "Aplicativos",
+            "Manutenção"
+          ],
+          "icone": "Car",
+          "cor": "#1D4ED8",
+          "limiteMensal": 1300,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_saude",
+          "nome": "Saúde",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Plano de Saúde",
+            "Consultas",
+            "Exames",
+            "Farmácia"
+          ],
+          "icone": "HeartPulse",
+          "cor": "#DC2626",
+          "limiteMensal": 1400,
+          "relevanteIrpf": true,
+          "regraFiscal": "Consultas, exames, hospitais e planos podem ser relevantes ao IRPF (exceto farmácia comum sem internação)",
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_educacao",
+          "nome": "Educação",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Escola",
+            "Cursos",
+            "Material Escolar"
+          ],
+          "icone": "GraduationCap",
+          "cor": "#1D4ED8",
+          "limiteMensal": 1600,
+          "relevanteIrpf": true,
+          "regraFiscal": "Ensino regular sujeito a limite anual vigente",
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_lazer",
+          "nome": "Lazer",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Cinema",
+            "Viagens",
+            "Streaming"
+          ],
+          "icone": "Smile",
+          "cor": "#64748B",
+          "limiteMensal": 800,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_seguros",
+          "nome": "Seguros",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Seguro Auto",
+            "Seguro Residencial",
+            "Seguro Vida"
+          ],
+          "icone": "Shield",
+          "cor": "#1D4ED8",
+          "limiteMensal": 500,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_assinaturas",
+          "nome": "Assinaturas",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Software",
+            "Clubes",
+            "Streaming"
+          ],
+          "icone": "Repeat",
+          "cor": "#64748B",
+          "limiteMensal": 300,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_familia",
+          "nome": "Família",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Vestuário",
+            "Casa"
+          ],
+          "icone": "Users",
+          "cor": "#1D4ED8",
+          "limiteMensal": 700,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_filhos",
+          "nome": "Filhos e dependentes",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Atividades",
+            "Vestuário Infantil"
+          ],
+          "icone": "Baby",
+          "cor": "#1D4ED8",
+          "limiteMensal": 600,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_animais",
+          "nome": "Animais",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Ração",
+            "Veterinário"
+          ],
+          "icone": "PawPrint",
+          "cor": "#64748B",
+          "limiteMensal": 350,
+          "relevanteIrpf": false,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_dividas",
+          "nome": "Dívidas",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Financiamento Imóvel",
+            "Financiamento Veículo"
+          ],
+          "icone": "Landmark",
+          "cor": "#DC2626",
+          "limiteMensal": 3600,
+          "relevanteIrpf": true,
+          "regraFiscal": "Informar saldo devedor e parcelas em Dívidas e Ônus ou Bens e Direitos",
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_invest",
+          "nome": "Investimentos",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Reserva de Emergência",
+            "Previdência Privada"
+          ],
+          "icone": "TrendingUp",
+          "cor": "#16A34A",
+          "limiteMensal": 1800,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_impostos",
+          "nome": "Impostos",
+          "tipo": "despesa",
+          "subcategorias": [
+            "IPTU",
+            "IPVA",
+            "IRRF",
+            "INSS",
+            "Taxas"
+          ],
+          "icone": "FileText",
+          "cor": "#DC2626",
+          "limiteMensal": 1500,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_doacoes",
+          "nome": "Doações",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Assistência Social",
+            "Incentivadas"
+          ],
+          "icone": "HeartHandshake",
+          "cor": "#1D4ED8",
+          "limiteMensal": 300,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_servicos",
+          "nome": "Serviços profissionais",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Contabilidade",
+            "Advocacia",
+            "Manutenção"
+          ],
+          "icone": "Wrench",
+          "cor": "#64748B",
+          "limiteMensal": 500,
+          "relevanteIrpf": true,
+          "ativa": true
+        },
+        {
+          "id": "cat_desp_outras",
+          "nome": "Outras despesas",
+          "tipo": "despesa",
+          "subcategorias": [
+            "Imprevistos"
+          ],
+          "icone": "MoreHorizontal",
+          "cor": "#64748B",
+          "limiteMensal": 400,
+          "relevanteIrpf": false,
+          "ativa": true
+        }
+      ],
+      "providers": [
+        {
+          "id": "prov_clinica",
+          "nomeRazaoSocial": "Clínica Médica Vida Plena Ltda",
+          "nomeFantasia": "Clínica Vida Plena",
+          "cpfCnpj": "12.345.678/0001-90",
+          "tipoPrestador": "Pessoa Jurídica",
+          "especialidade": "Pediatria e Clínica Geral",
+          "conselhoRegistro": "CRM-SP",
+          "numeroRegistro": "142890",
+          "telefone": "(11) 3000-4100",
+          "email": "atendimento@vidaplena.exemplo.br",
+          "endereco": "Av. Paulista, 1200 — São Paulo/SP"
+        },
+        {
+          "id": "prov_operadora",
+          "nomeRazaoSocial": "Saúde Brasil Cooperativa Médica",
+          "nomeFantasia": "Saúde Brasil Planos",
+          "cpfCnpj": "98.765.432/0001-10",
+          "tipoPrestador": "Operadora de Saúde",
+          "especialidade": "Plano de Saúde Familiar",
+          "telefone": "0800 770 2027",
+          "email": "faturamento@saudebrasil.exemplo.br"
+        },
+        {
+          "id": "prov_escola",
+          "nomeRazaoSocial": "Colégio Horizonte Educacional S.A.",
+          "nomeFantasia": "Colégio Horizonte",
+          "cpfCnpj": "45.678.901/0001-22",
+          "tipoPrestador": "Instituição de Ensino",
+          "especialidade": "Ensino Fundamental",
+          "telefone": "(11) 3456-8800",
+          "email": "secretaria@horizonte.exemplo.br"
+        },
+        {
+          "id": "prov_lab",
+          "nomeRazaoSocial": "Laboratório Diagnóstico Central Ltda",
+          "nomeFantasia": "Lab Central",
+          "cpfCnpj": "33.221.445/0001-55",
+          "tipoPrestador": "Pessoa Jurídica",
+          "especialidade": "Exames Laboratoriais e Imagem",
+          "telefone": "(11) 3222-9000"
+        }
+      ],
+      "transactions": [
+        {
+          "id": "tx_jan_sal1",
+          "anoCalendario": 2027,
+          "tipo": "receita",
+          "descricao": "Salário Líquido — Carlos Eduardo",
+          "valor": 9800,
+          "dataCompra": "2027-01-05",
+          "dataVencimento": "2027-01-05",
+          "dataPagamento": "2027-01-05",
+          "categoriaId": "cat_rec_salario",
+          "subcategoria": "Salário CLT",
+          "contaId": "acc_azul",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-01",
+          "tags": [
+            "salário",
+            "fixo"
+          ],
+          "favorecido": "Empresa Alfa Tecnologia Ltda",
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-01-05T09:00:00Z",
+          "atualizadoEm": "2027-01-05T09:00:00Z"
+        },
+        {
+          "id": "tx_jan_sal2",
+          "anoCalendario": 2027,
+          "tipo": "receita",
+          "descricao": "Salário Líquido — Mariana",
+          "valor": 5400,
+          "dataCompra": "2027-01-05",
+          "dataVencimento": "2027-01-05",
+          "dataPagamento": "2027-01-05",
+          "categoriaId": "cat_rec_salario",
+          "subcategoria": "Salário CLT",
+          "contaId": "acc_digital",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-01",
+          "tags": [
+            "salário"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_mariana",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-01-05T09:10:00Z",
+          "atualizadoEm": "2027-01-05T09:10:00Z"
+        },
+        {
+          "id": "tx_jan_fin",
+          "anoCalendario": 2027,
+          "tipo": "financiamento",
+          "descricao": "Parcela Financiamento Habitacional",
+          "valor": 2380,
+          "dataCompra": "2027-01-10",
+          "dataVencimento": "2027-01-10",
+          "dataPagamento": "2027-01-10",
+          "categoriaId": "cat_desp_dividas",
+          "subcategoria": "Financiamento Imóvel",
+          "contaId": "acc_azul",
+          "formaPagamento": "debito_automatico",
+          "situacao": "pago",
+          "competencia": "2027-01",
+          "tags": [
+            "moradia",
+            "financiamento"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-01-10T08:00:00Z",
+          "atualizadoEm": "2027-01-10T08:00:00Z"
+        },
+        {
+          "id": "tx_jan_alim",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Supermercado Bom Preço (Jan)",
+          "valor": 1620,
+          "dataCompra": "2027-01-14",
+          "dataVencimento": "2027-01-17",
+          "dataPagamento": "2027-01-17",
+          "categoriaId": "cat_desp_alimentacao",
+          "subcategoria": "Supermercado",
+          "cartaoId": "card_familia",
+          "formaPagamento": "credito",
+          "situacao": "pago",
+          "competencia": "2027-01",
+          "tags": [
+            "mercado"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_mariana",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": false,
+          "criadoEm": "2027-01-14T18:00:00Z",
+          "atualizadoEm": "2027-01-14T18:00:00Z"
+        },
+        {
+          "id": "tx_jan_esc",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Mensalidade Colégio Horizonte (Lucas)",
+          "valor": 1380,
+          "dataCompra": "2027-01-08",
+          "dataVencimento": "2027-01-08",
+          "dataPagamento": "2027-01-08",
+          "categoriaId": "cat_desp_educacao",
+          "subcategoria": "Escola",
+          "contaId": "acc_azul",
+          "formaPagamento": "boleto",
+          "situacao": "pago",
+          "competencia": "2027-01",
+          "tags": [
+            "escola",
+            "irpf"
+          ],
+          "favorecido": "Colégio Horizonte Educacional S.A.",
+          "cpfCnpj": "45.678.901/0001-22",
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_lucas",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-01-08T10:00:00Z",
+          "atualizadoEm": "2027-01-08T10:00:00Z"
+        },
+        {
+          "id": "tx_fev_sal1",
+          "anoCalendario": 2027,
+          "tipo": "receita",
+          "descricao": "Salário Líquido — Carlos Eduardo",
+          "valor": 9800,
+          "dataCompra": "2027-02-05",
+          "dataVencimento": "2027-02-05",
+          "dataPagamento": "2027-02-05",
+          "categoriaId": "cat_rec_salario",
+          "subcategoria": "Salário CLT",
+          "contaId": "acc_azul",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-02",
+          "tags": [
+            "salário"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-02-05T09:00:00Z",
+          "atualizadoEm": "2027-02-05T09:00:00Z"
+        },
+        {
+          "id": "tx_fev_sal2",
+          "anoCalendario": 2027,
+          "tipo": "receita",
+          "descricao": "Salário Líquido — Mariana",
+          "valor": 5400,
+          "dataCompra": "2027-02-05",
+          "dataVencimento": "2027-02-05",
+          "dataPagamento": "2027-02-05",
+          "categoriaId": "cat_rec_salario",
+          "subcategoria": "Salário CLT",
+          "contaId": "acc_digital",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-02",
+          "tags": [
+            "salário"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_mariana",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-02-05T09:15:00Z",
+          "atualizadoEm": "2027-02-05T09:15:00Z"
+        },
+        {
+          "id": "tx_fev_fin",
+          "anoCalendario": 2027,
+          "tipo": "financiamento",
+          "descricao": "Parcela Financiamento Habitacional",
+          "valor": 2380,
+          "dataCompra": "2027-02-10",
+          "dataVencimento": "2027-02-10",
+          "dataPagamento": "2027-02-10",
+          "categoriaId": "cat_desp_dividas",
+          "subcategoria": "Financiamento Imóvel",
+          "contaId": "acc_azul",
+          "formaPagamento": "debito_automatico",
+          "situacao": "pago",
+          "competencia": "2027-02",
+          "tags": [
+            "moradia"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-02-10T08:00:00Z",
+          "atualizadoEm": "2027-02-10T08:00:00Z"
+        },
+        {
+          "id": "tx_fev_alim",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Supermercado Bom Preço (Fev)",
+          "valor": 1710,
+          "dataCompra": "2027-02-12",
+          "dataVencimento": "2027-02-17",
+          "dataPagamento": "2027-02-17",
+          "categoriaId": "cat_desp_alimentacao",
+          "subcategoria": "Supermercado",
+          "cartaoId": "card_familia",
+          "formaPagamento": "credito",
+          "situacao": "pago",
+          "competencia": "2027-02",
+          "tags": [
+            "mercado"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_mariana",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": false,
+          "criadoEm": "2027-02-12T17:00:00Z",
+          "atualizadoEm": "2027-02-12T17:00:00Z"
+        },
+        {
+          "id": "tx_fev_esc",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Mensalidade Colégio Horizonte (Lucas)",
+          "valor": 1380,
+          "dataCompra": "2027-02-08",
+          "dataVencimento": "2027-02-08",
+          "dataPagamento": "2027-02-08",
+          "categoriaId": "cat_desp_educacao",
+          "subcategoria": "Escola",
+          "contaId": "acc_azul",
+          "formaPagamento": "boleto",
+          "situacao": "pago",
+          "competencia": "2027-02",
+          "tags": [
+            "escola",
+            "irpf"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_lucas",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-02-08T10:00:00Z",
+          "atualizadoEm": "2027-02-08T10:00:00Z"
+        },
+        {
+          "id": "tx_mar_sal1",
+          "anoCalendario": 2027,
+          "tipo": "receita",
+          "descricao": "Salário Líquido — Carlos Eduardo",
+          "valor": 9800,
+          "dataCompra": "2027-03-05",
+          "dataVencimento": "2027-03-05",
+          "dataPagamento": "2027-03-05",
+          "categoriaId": "cat_rec_salario",
+          "subcategoria": "Salário CLT",
+          "contaId": "acc_azul",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "salário",
+            "fixo"
+          ],
+          "favorecido": "Empresa Alfa Tecnologia Ltda",
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-05T09:00:00Z",
+          "atualizadoEm": "2027-03-05T09:00:00Z"
+        },
+        {
+          "id": "tx_mar_sal2",
+          "anoCalendario": 2027,
+          "tipo": "receita",
+          "descricao": "Salário Líquido — Mariana",
+          "valor": 5400,
+          "dataCompra": "2027-03-05",
+          "dataVencimento": "2027-03-05",
+          "dataPagamento": "2027-03-05",
+          "categoriaId": "cat_rec_salario",
+          "subcategoria": "Salário CLT",
+          "contaId": "acc_digital",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "salário"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_mariana",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-05T09:10:00Z",
+          "atualizadoEm": "2027-03-05T09:10:00Z"
+        },
+        {
+          "id": "tx_mar_extra",
+          "anoCalendario": 2027,
+          "tipo": "receita",
+          "descricao": "Projeto Consultoria TI (Renda Extra)",
+          "valor": 1950,
+          "dataCompra": "2027-03-12",
+          "dataVencimento": "2027-03-12",
+          "dataPagamento": "2027-03-12",
+          "categoriaId": "cat_rec_extra",
+          "subcategoria": "Consultoria",
+          "contaId": "acc_azul",
+          "formaPagamento": "pix",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "consultoria"
+          ],
+          "centroCusto": "pessoal",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": false,
+          "criadoEm": "2027-03-12T14:20:00Z",
+          "atualizadoEm": "2027-03-12T14:20:00Z"
+        },
+        {
+          "id": "tx_mar_fin_imovel",
+          "anoCalendario": 2027,
+          "tipo": "financiamento",
+          "descricao": "Parcela Financiamento Habitacional",
+          "valor": 2380,
+          "dataCompra": "2027-03-10",
+          "dataVencimento": "2027-03-10",
+          "dataPagamento": "2027-03-10",
+          "categoriaId": "cat_desp_dividas",
+          "subcategoria": "Financiamento Imóvel",
+          "contaId": "acc_azul",
+          "formaPagamento": "debito_automatico",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "habitação",
+            "fixo"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-10T08:00:00Z",
+          "atualizadoEm": "2027-03-10T08:00:00Z"
+        },
+        {
+          "id": "tx_mar_fin_carro",
+          "anoCalendario": 2027,
+          "tipo": "financiamento",
+          "descricao": "Parcela CDC Veículo Sedan",
+          "valor": 1150,
+          "dataCompra": "2027-03-14",
+          "dataVencimento": "2027-03-18",
+          "categoriaId": "cat_desp_dividas",
+          "subcategoria": "Financiamento Veículo",
+          "contaId": "acc_azul",
+          "formaPagamento": "boleto",
+          "situacao": "pendente",
+          "competencia": "2027-03",
+          "tags": [
+            "veículo"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-14T08:00:00Z",
+          "atualizadoEm": "2027-03-14T08:00:00Z"
+        },
+        {
+          "id": "tx_mar_condo",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Condomínio + Água + Gás",
+          "valor": 1180,
+          "dataCompra": "2027-03-08",
+          "dataVencimento": "2027-03-10",
+          "dataPagamento": "2027-03-10",
+          "categoriaId": "cat_desp_moradia",
+          "subcategoria": "Condomínio",
+          "contaId": "acc_azul",
+          "formaPagamento": "boleto",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "moradia",
+            "fixo"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-08T11:00:00Z",
+          "atualizadoEm": "2027-03-08T11:00:00Z"
+        },
+        {
+          "id": "tx_mar_energia",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Conta de Energia Elétrica",
+          "valor": 345.8,
+          "dataCompra": "2027-03-05",
+          "dataVencimento": "2027-03-12",
+          "categoriaId": "cat_desp_moradia",
+          "subcategoria": "Energia",
+          "contaId": "acc_azul",
+          "formaPagamento": "pix",
+          "situacao": "vencido",
+          "competencia": "2027-03",
+          "tags": [
+            "energia",
+            "alerta"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-05T11:00:00Z",
+          "atualizadoEm": "2027-03-05T11:00:00Z"
+        },
+        {
+          "id": "tx_mar_plano",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Plano de Saúde Familiar — Saúde Brasil",
+          "valor": 1240,
+          "dataCompra": "2027-03-07",
+          "dataVencimento": "2027-03-07",
+          "dataPagamento": "2027-03-07",
+          "categoriaId": "cat_desp_saude",
+          "subcategoria": "Plano de Saúde",
+          "contaId": "acc_azul",
+          "formaPagamento": "debito_automatico",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "saúde",
+            "irpf"
+          ],
+          "favorecido": "Saúde Brasil Cooperativa Médica",
+          "cpfCnpj": "98.765.432/0001-10",
+          "numeroDocumento": "BOL-202703-991",
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-07T09:30:00Z",
+          "atualizadoEm": "2027-03-07T09:30:00Z"
+        },
+        {
+          "id": "tx_mar_escola",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Mensalidade Colégio Horizonte (Lucas)",
+          "valor": 1380,
+          "dataCompra": "2027-03-08",
+          "dataVencimento": "2027-03-08",
+          "dataPagamento": "2027-03-08",
+          "categoriaId": "cat_desp_educacao",
+          "subcategoria": "Escola",
+          "contaId": "acc_azul",
+          "formaPagamento": "boleto",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "escola",
+            "irpf"
+          ],
+          "favorecido": "Colégio Horizonte Educacional S.A.",
+          "cpfCnpj": "45.678.901/0001-22",
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_lucas",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-08T10:00:00Z",
+          "atualizadoEm": "2027-03-08T10:00:00Z"
+        },
+        {
+          "id": "tx_mar_supermercado",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Supermercado + Hortifruti (Rateado)",
+          "valor": 1980,
+          "dataCompra": "2027-03-09",
+          "dataVencimento": "2027-03-17",
+          "categoriaId": "cat_desp_alimentacao",
+          "subcategoria": "Supermercado",
+          "cartaoId": "card_familia",
+          "formaPagamento": "credito",
+          "situacao": "pendente",
+          "competencia": "2027-03",
+          "tags": [
+            "mercado",
+            "rateio"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_mariana",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": false,
+          "rateio": [
+            {
+              "id": "rat_1",
+              "categoriaId": "cat_desp_alimentacao",
+              "valor": 1680,
+              "percentual": 84.8
+            },
+            {
+              "id": "rat_2",
+              "categoriaId": "cat_desp_animais",
+              "valor": 300,
+              "percentual": 15.2
+            }
+          ],
+          "criadoEm": "2027-03-09T18:30:00Z",
+          "atualizadoEm": "2027-03-09T18:30:00Z"
+        },
+        {
+          "id": "tx_mar_restaurante",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Restaurantes e Lanches de Fim de Semana",
+          "valor": 640,
+          "dataCompra": "2027-03-13",
+          "dataVencimento": "2027-03-25",
+          "categoriaId": "cat_desp_alimentacao",
+          "subcategoria": "Restaurantes",
+          "cartaoId": "card_platinum",
+          "formaPagamento": "credito",
+          "situacao": "pendente",
+          "competencia": "2027-03",
+          "tags": [
+            "restaurante"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": false,
+          "criadoEm": "2027-03-13T21:00:00Z",
+          "atualizadoEm": "2027-03-13T21:00:00Z"
+        },
+        {
+          "id": "tx_mar_combustivel",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Combustível Posto Estrela",
+          "valor": 680,
+          "dataCompra": "2027-03-11",
+          "dataVencimento": "2027-03-25",
+          "categoriaId": "cat_desp_transporte",
+          "subcategoria": "Combustível",
+          "cartaoId": "card_platinum",
+          "formaPagamento": "credito",
+          "situacao": "pendente",
+          "competencia": "2027-03",
+          "tags": [
+            "carro"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": false,
+          "criadoEm": "2027-03-11T17:10:00Z",
+          "atualizadoEm": "2027-03-11T17:10:00Z"
+        },
+        {
+          "id": "tx_mar_invest",
+          "anoCalendario": 2027,
+          "tipo": "investimento",
+          "descricao": "Aporte Mensal Reserva de Emergência",
+          "valor": 1500,
+          "dataCompra": "2027-03-06",
+          "dataVencimento": "2027-03-06",
+          "dataPagamento": "2027-03-06",
+          "categoriaId": "cat_desp_invest",
+          "subcategoria": "Reserva de Emergência",
+          "contaId": "acc_azul",
+          "contaDestinoId": "acc_reserva",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "meta",
+            "reserva"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "fixa",
+          "recorrente": true,
+          "parcelado": false,
+          "criadoEm": "2027-03-06T10:00:00Z",
+          "atualizadoEm": "2027-03-06T10:00:00Z"
+        },
+        {
+          "id": "tx_parc_notebook_3",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Notebook Trabalho (Parcela 3/6)",
+          "valor": 850,
+          "dataCompra": "2027-01-12",
+          "dataVencimento": "2027-03-25",
+          "categoriaId": "cat_desp_servicos",
+          "subcategoria": "Equipamentos",
+          "cartaoId": "card_platinum",
+          "formaPagamento": "credito",
+          "situacao": "pendente",
+          "competencia": "2027-03",
+          "tags": [
+            "parcelado",
+            "trabalho"
+          ],
+          "centroCusto": "pessoal",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": true,
+          "valorTotalCompra": 5100,
+          "totalParcelas": 6,
+          "parcelaAtual": 3,
+          "dataEncerramento": "2027-06-25",
+          "grupoParcelamentoId": "grp_notebook",
+          "criadoEm": "2027-01-12T15:00:00Z",
+          "atualizadoEm": "2027-01-12T15:00:00Z"
+        },
+        {
+          "id": "tx_parc_notebook_4",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Notebook Trabalho (Parcela 4/6)",
+          "valor": 850,
+          "dataCompra": "2027-01-12",
+          "dataVencimento": "2027-04-25",
+          "categoriaId": "cat_desp_servicos",
+          "subcategoria": "Equipamentos",
+          "cartaoId": "card_platinum",
+          "formaPagamento": "credito",
+          "situacao": "previsto",
+          "competencia": "2027-04",
+          "tags": [
+            "parcelado",
+            "trabalho"
+          ],
+          "centroCusto": "pessoal",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": true,
+          "valorTotalCompra": 5100,
+          "totalParcelas": 6,
+          "parcelaAtual": 4,
+          "dataEncerramento": "2027-06-25",
+          "grupoParcelamentoId": "grp_notebook",
+          "criadoEm": "2027-01-12T15:00:00Z",
+          "atualizadoEm": "2027-01-12T15:00:00Z"
+        },
+        {
+          "id": "tx_parc_notebook_5",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Notebook Trabalho (Parcela 5/6)",
+          "valor": 850,
+          "dataCompra": "2027-01-12",
+          "dataVencimento": "2027-05-25",
+          "categoriaId": "cat_desp_servicos",
+          "subcategoria": "Equipamentos",
+          "cartaoId": "card_platinum",
+          "formaPagamento": "credito",
+          "situacao": "previsto",
+          "competencia": "2027-05",
+          "tags": [
+            "parcelado",
+            "trabalho"
+          ],
+          "centroCusto": "pessoal",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": true,
+          "valorTotalCompra": 5100,
+          "totalParcelas": 6,
+          "parcelaAtual": 5,
+          "dataEncerramento": "2027-06-25",
+          "grupoParcelamentoId": "grp_notebook",
+          "criadoEm": "2027-01-12T15:00:00Z",
+          "atualizadoEm": "2027-01-12T15:00:00Z"
+        },
+        {
+          "id": "tx_parc_pneus_1",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Jogo de Pneus + Alinhamento (1/4)",
+          "valor": 620,
+          "dataCompra": "2027-03-04",
+          "dataVencimento": "2027-03-25",
+          "categoriaId": "cat_desp_transporte",
+          "subcategoria": "Manutenção",
+          "cartaoId": "card_platinum",
+          "formaPagamento": "credito",
+          "situacao": "pendente",
+          "competencia": "2027-03",
+          "tags": [
+            "parcelado",
+            "carro"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": true,
+          "valorTotalCompra": 2480,
+          "totalParcelas": 4,
+          "parcelaAtual": 1,
+          "dataEncerramento": "2027-06-25",
+          "grupoParcelamentoId": "grp_pneus",
+          "criadoEm": "2027-03-04T11:30:00Z",
+          "atualizadoEm": "2027-03-04T11:30:00Z"
+        },
+        {
+          "id": "tx_parc_pneus_2",
+          "anoCalendario": 2027,
+          "tipo": "despesa",
+          "descricao": "Jogo de Pneus + Alinhamento (2/4)",
+          "valor": 620,
+          "dataCompra": "2027-03-04",
+          "dataVencimento": "2027-04-25",
+          "categoriaId": "cat_desp_transporte",
+          "subcategoria": "Manutenção",
+          "cartaoId": "card_platinum",
+          "formaPagamento": "credito",
+          "situacao": "previsto",
+          "competencia": "2027-04",
+          "tags": [
+            "parcelado",
+            "carro"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": true,
+          "valorTotalCompra": 2480,
+          "totalParcelas": 4,
+          "parcelaAtual": 2,
+          "dataEncerramento": "2027-06-25",
+          "grupoParcelamentoId": "grp_pneus",
+          "criadoEm": "2027-03-04T11:30:00Z",
+          "atualizadoEm": "2027-03-04T11:30:00Z"
+        },
+        {
+          "id": "tx_mar_reembolso",
+          "anoCalendario": 2027,
+          "tipo": "reembolso",
+          "descricao": "Reembolso Exames Laboratoriais — Saúde Brasil",
+          "valor": 320,
+          "dataCompra": "2027-03-11",
+          "dataVencimento": "2027-03-11",
+          "dataPagamento": "2027-03-11",
+          "categoriaId": "cat_rec_reembolso",
+          "subcategoria": "Plano de Saúde",
+          "contaId": "acc_azul",
+          "formaPagamento": "transferencia",
+          "situacao": "pago",
+          "competencia": "2027-03",
+          "tags": [
+            "reembolso",
+            "irpf"
+          ],
+          "centroCusto": "familiar",
+          "membroFamiliaId": "fam_carlos",
+          "naturezaDespesa": "variavel",
+          "recorrente": false,
+          "parcelado": false,
+          "criadoEm": "2027-03-11T16:00:00Z",
+          "atualizadoEm": "2027-03-11T16:00:00Z"
+        }
+      ],
+      "taxes": [
+        {
+          "id": "tax_iptu_1",
+          "anoCalendario": 2027,
+          "tipo": "IPTU",
+          "esfera": "municipal",
+          "encargoEmpregador": false,
+          "descricao": "IPTU 2027 Apartamento — Parcela 1/10",
+          "valorOriginal": 285,
+          "jurosMultas": 0,
+          "valorTotalPago": 285,
+          "competencia": "2027-01",
+          "dataVencimento": "2027-01-20",
+          "dataPagamento": "2027-01-19",
+          "situacao": "pago",
+          "orgaoArrecadador": "Prefeitura Municipal",
+          "bemOuRendimento": "Apartamento Residencial Bairro Jardim",
+          "numeroParcela": "1/10",
+          "comprovanteNome": "iptu_jan_2027.pdf"
+        },
+        {
+          "id": "tax_iptu_2",
+          "anoCalendario": 2027,
+          "tipo": "IPTU",
+          "esfera": "municipal",
+          "encargoEmpregador": false,
+          "descricao": "IPTU 2027 Apartamento — Parcela 2/10 (pago com 2 dias de atraso)",
+          "valorOriginal": 285,
+          "jurosMultas": 14.25,
+          "valorTotalPago": 299.25,
+          "competencia": "2027-02",
+          "dataVencimento": "2027-02-20",
+          "dataPagamento": "2027-02-22",
+          "situacao": "pago",
+          "orgaoArrecadador": "Prefeitura Municipal",
+          "bemOuRendimento": "Apartamento Residencial Bairro Jardim",
+          "numeroParcela": "2/10",
+          "comprovanteNome": "iptu_fev_2027.pdf"
+        },
+        {
+          "id": "tax_iptu_3",
+          "anoCalendario": 2027,
+          "tipo": "IPTU",
+          "esfera": "municipal",
+          "encargoEmpregador": false,
+          "descricao": "IPTU 2027 Apartamento — Parcela 3/10",
+          "valorOriginal": 285,
+          "jurosMultas": 0,
+          "valorTotalPago": 0,
+          "competencia": "2027-03",
+          "dataVencimento": "2027-03-20",
+          "situacao": "pendente",
+          "orgaoArrecadador": "Prefeitura Municipal",
+          "bemOuRendimento": "Apartamento Residencial Bairro Jardim",
+          "numeroParcela": "3/10"
+        },
+        {
+          "id": "tax_ipva_2027",
+          "anoCalendario": 2027,
+          "tipo": "IPVA",
+          "esfera": "estadual",
+          "encargoEmpregador": false,
+          "descricao": "IPVA 2027 Cota Única Sedan 2024",
+          "valorOriginal": 3420,
+          "jurosMultas": 0,
+          "valorTotalPago": 3420,
+          "competencia": "2027-01",
+          "dataVencimento": "2027-01-18",
+          "dataPagamento": "2027-01-17",
+          "situacao": "pago",
+          "orgaoArrecadador": "SEFAZ Estadual",
+          "bemOuRendimento": "Automóvel Sedan 2024 Flex",
+          "numeroParcela": "Cota Única",
+          "comprovanteNome": "ipva_2027_quitado.pdf"
+        },
+        {
+          "id": "tax_licenc_2027",
+          "anoCalendario": 2027,
+          "tipo": "Licenciamento",
+          "esfera": "estadual",
+          "encargoEmpregador": false,
+          "descricao": "Licenciamento Anual CRLV-e 2027",
+          "valorOriginal": 168.4,
+          "jurosMultas": 0,
+          "valorTotalPago": 0,
+          "competencia": "2027-04",
+          "dataVencimento": "2027-04-30",
+          "situacao": "previsto",
+          "orgaoArrecadador": "DETRAN Estadual",
+          "bemOuRendimento": "Automóvel Sedan 2024 Flex"
+        },
+        {
+          "id": "tax_irrf_mar",
+          "anoCalendario": 2027,
+          "tipo": "IRRF",
+          "esfera": "federal",
+          "encargoEmpregador": false,
+          "descricao": "IRRF Retido na Fonte sobre Salário (Mar/2027)",
+          "valorOriginal": 1485,
+          "jurosMultas": 0,
+          "valorTotalPago": 1485,
+          "competencia": "2027-03",
+          "dataVencimento": "2027-03-05",
+          "dataPagamento": "2027-03-05",
+          "situacao": "pago",
+          "orgaoArrecadador": "Receita Federal do Brasil",
+          "bemOuRendimento": "Salário CLT — Carlos Eduardo",
+          "comprovanteNome": "holerite_mar_2027.pdf"
+        },
+        {
+          "id": "tax_inss_mar",
+          "anoCalendario": 2027,
+          "tipo": "INSS",
+          "esfera": "federal",
+          "encargoEmpregador": false,
+          "descricao": "INSS Contribuição Previdenciária (Mar/2027)",
+          "valorOriginal": 951.6,
+          "jurosMultas": 0,
+          "valorTotalPago": 951.6,
+          "competencia": "2027-03",
+          "dataVencimento": "2027-03-05",
+          "dataPagamento": "2027-03-05",
+          "situacao": "pago",
+          "orgaoArrecadador": "Receita Federal / INSS",
+          "bemOuRendimento": "Salário CLT — Carlos Eduardo"
+        },
+        {
+          "id": "tax_fgts_mar",
+          "anoCalendario": 2027,
+          "tipo": "FGTS",
+          "esfera": "federal",
+          "encargoEmpregador": true,
+          "descricao": "Depósito FGTS Empregador (8% — Mar/2027)",
+          "valorOriginal": 1020,
+          "jurosMultas": 0,
+          "valorTotalPago": 1020,
+          "competencia": "2027-03",
+          "dataVencimento": "2027-03-07",
+          "dataPagamento": "2027-03-07",
+          "situacao": "pago",
+          "orgaoArrecadador": "Caixa Econômica Federal — FGTS",
+          "bemOuRendimento": "Vínculo CLT — Não somado à carga tributária paga pelo titular",
+          "observacoes": "Encargo depositado pelo empregador, exibido separadamente como benefício/depósito vinculado."
+        }
+      ],
+      "irpfExpenses": [
+        {
+          "id": "irpf_plano_mar",
+          "anoCalendario": 2027,
+          "categoria": "Planos de saúde",
+          "providerId": "prov_operadora",
+          "nomePrestador": "Saúde Brasil Cooperativa Médica",
+          "cpfCnpj": "98.765.432/0001-10",
+          "especialidade": "Plano de Saúde Familiar",
+          "nomeBeneficiario": "Carlos Eduardo Bandeira (Titular + Dependentes)",
+          "relacaoBeneficiario": "titular",
+          "descricaoServico": "Mensalidade Plano de Saúde (1º Trimestre 2027)",
+          "dataServico": "2027-03-07",
+          "dataPagamento": "2027-03-07",
+          "valorPago": 3720,
+          "valorReembolsado": 0,
+          "valorLiquido": 3720,
+          "formaPagamento": "debito_automatico",
+          "numeroDocumento": "BOL-SB-2027-T1",
+          "anexoComprovante": "comprovante_saude_brasil_t1.pdf",
+          "anexoNotaFiscal": "demonstrativo_saude_brasil.pdf",
+          "situacaoDocumentacao": "completo",
+          "classificacaoPreliminar": "potencialmente_dedutivel",
+          "regraAtualizadaEm": "2027-01-02"
+        },
+        {
+          "id": "irpf_pediatra_lucas",
+          "anoCalendario": 2027,
+          "categoria": "Hospitais",
+          "providerId": "prov_clinica",
+          "nomePrestador": "Clínica Médica Vida Plena Ltda",
+          "cpfCnpj": "12.345.678/0001-90",
+          "registroProfissional": "CRM-SP 142890",
+          "especialidade": "Pediatria",
+          "nomeBeneficiario": "Lucas Costa Bandeira",
+          "relacaoBeneficiario": "dependente",
+          "dependenteId": "dep_lucas",
+          "descricaoServico": "Consulta Pediátrica de Acompanhamento",
+          "dataServico": "2027-02-18",
+          "dataPagamento": "2027-02-18",
+          "valorPago": 450,
+          "valorReembolsado": 0,
+          "valorLiquido": 450,
+          "formaPagamento": "pix",
+          "numeroDocumento": "NFSe-2027-0881",
+          "anexoNotaFiscal": "nfse_pediatra_lucas.pdf",
+          "anexoComprovante": "pix_pediatra.pdf",
+          "situacaoDocumentacao": "completo",
+          "classificacaoPreliminar": "potencialmente_dedutivel",
+          "regraAtualizadaEm": "2027-01-02"
+        },
+        {
+          "id": "irpf_exames_reemb",
+          "anoCalendario": 2027,
+          "categoria": "Exames",
+          "providerId": "prov_lab",
+          "nomePrestador": "Laboratório Diagnóstico Central Ltda",
+          "cpfCnpj": "33.221.445/0001-55",
+          "especialidade": "Exames Laboratoriais",
+          "nomeBeneficiario": "Carlos Eduardo Bandeira",
+          "relacaoBeneficiario": "titular",
+          "descricaoServico": "Check-up Laboratorial Anual (com reembolso parcial)",
+          "dataServico": "2027-03-02",
+          "dataPagamento": "2027-03-02",
+          "valorPago": 580,
+          "valorReembolsado": 320,
+          "valorLiquido": 260,
+          "formaPagamento": "credito",
+          "numeroDocumento": "NF-LAB-9041",
+          "anexoNotaFiscal": "nf_lab_central.pdf",
+          "situacaoDocumentacao": "completo",
+          "classificacaoPreliminar": "parcialmente_dedutivel",
+          "regraAtualizadaEm": "2027-01-02",
+          "observacoes": "Reembolso de R$ 320,00 abatido do valor bruto para evitar dupla dedução."
+        },
+        {
+          "id": "irpf_escola_lucas",
+          "anoCalendario": 2027,
+          "categoria": "Educação",
+          "providerId": "prov_escola",
+          "nomePrestador": "Colégio Horizonte Educacional S.A.",
+          "cpfCnpj": "45.678.901/0001-22",
+          "especialidade": "Ensino Fundamental",
+          "nomeBeneficiario": "Lucas Costa Bandeira",
+          "relacaoBeneficiario": "dependente",
+          "dependenteId": "dep_lucas",
+          "descricaoServico": "Mensalidades Escolares (Jan–Mar/2027)",
+          "dataServico": "2027-03-08",
+          "dataPagamento": "2027-03-08",
+          "valorPago": 4140,
+          "valorReembolsado": 0,
+          "valorLiquido": 4140,
+          "formaPagamento": "boleto",
+          "numeroDocumento": "BOL-CH-2027-Q1",
+          "anexoComprovante": "boletos_colegio_t1.pdf",
+          "situacaoDocumentacao": "completo",
+          "classificacaoPreliminar": "sujeito_a_limite",
+          "regraAtualizadaEm": "2027-01-02"
+        },
+        {
+          "id": "irpf_fisio_pendente",
+          "anoCalendario": 2027,
+          "categoria": "Honorários profissionais",
+          "nomePrestador": "Espaço Fisioterapia Bem-Estar",
+          "cpfCnpj": "",
+          "especialidade": "Fisioterapia",
+          "nomeBeneficiario": "Mariana Costa Bandeira",
+          "relacaoBeneficiario": "titular",
+          "descricaoServico": "Sessões de Fisioterapia Ortopédica (sem CNPJ informado)",
+          "dataServico": "2027-03-10",
+          "dataPagamento": "2027-03-10",
+          "valorPago": 480,
+          "valorReembolsado": 0,
+          "valorLiquido": 480,
+          "formaPagamento": "pix",
+          "numeroDocumento": "REC-PEND-01",
+          "situacaoDocumentacao": "incompleto",
+          "classificacaoPreliminar": "documento_incompleto",
+          "regraAtualizadaEm": "2027-01-02",
+          "observacoes": "Solicitar recibo oficial com CPF/CNPJ e registro CREFITO."
+        }
+      ],
+      "budgets": [
+        {
+          "id": "bud_mar_mor",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_moradia",
+          "valorOrcado": 1800,
+          "cenario": "realista"
+        },
+        {
+          "id": "bud_mar_ali",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_alimentacao",
+          "valorOrcado": 2100,
+          "cenario": "realista"
+        },
+        {
+          "id": "bud_mar_tra",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_transporte",
+          "valorOrcado": 1100,
+          "cenario": "realista"
+        },
+        {
+          "id": "bud_mar_sau",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_saude",
+          "valorOrcado": 1400,
+          "cenario": "realista"
+        },
+        {
+          "id": "bud_mar_edu",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_educacao",
+          "valorOrcado": 1500,
+          "cenario": "realista"
+        },
+        {
+          "id": "bud_mar_div",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_dividas",
+          "valorOrcado": 3600,
+          "cenario": "realista"
+        },
+        {
+          "id": "bud_mar_ser",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_servicos",
+          "valorOrcado": 750,
+          "cenario": "realista"
+        },
+        {
+          "id": "bud_mar_ali_cons",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_alimentacao",
+          "valorOrcado": 1800,
+          "cenario": "conservador"
+        },
+        {
+          "id": "bud_mar_ali_oti",
+          "anoCalendario": 2027,
+          "mes": "2027-03",
+          "categoriaId": "cat_desp_alimentacao",
+          "valorOrcado": 2400,
+          "cenario": "otimista"
+        }
+      ],
+      "goals": [
+        {
+          "id": "goal_reserva",
+          "nome": "Reserva de Emergência (6 meses)",
+          "categoria": "Segurança Financeira",
+          "valorAlvo": 60000,
+          "valorAtual": 42500,
+          "dataAlvo": "2027-12-20",
+          "aporteMensalPlanejado": 1800,
+          "aportes": [
+            {
+              "id": "ap_1",
+              "data": "2027-01-06",
+              "valor": 1500,
+              "observacao": "Aporte Janeiro"
+            },
+            {
+              "id": "ap_2",
+              "data": "2027-02-06",
+              "valor": 1500,
+              "observacao": "Aporte Fevereiro"
+            },
+            {
+              "id": "ap_3",
+              "data": "2027-03-06",
+              "valor": 1500,
+              "observacao": "Aporte Março"
+            }
+          ]
+        },
+        {
+          "id": "goal_viagem",
+          "nome": "Férias em Família 2027",
+          "categoria": "Lazer",
+          "valorAlvo": 12000,
+          "valorAtual": 4200,
+          "dataAlvo": "2027-11-30",
+          "aporteMensalPlanejado": 950,
+          "aportes": [
+            {
+              "id": "ap_v1",
+              "data": "2027-02-15",
+              "valor": 2200,
+              "observacao": "Reserva inicial"
+            },
+            {
+              "id": "ap_v2",
+              "data": "2027-03-10",
+              "valor": 2000,
+              "observacao": "Parte renda extra"
+            }
+          ]
+        },
+        {
+          "id": "goal_veiculo",
+          "nome": "Amortização Antecipada CDC Veículo",
+          "categoria": "Redução de Dívidas",
+          "valorAlvo": 24500,
+          "valorAtual": 5200,
+          "dataAlvo": "2027-10-30",
+          "aporteMensalPlanejado": 1100,
+          "aportes": [
+            {
+              "id": "ap_c1",
+              "data": "2027-02-20",
+              "valor": 5200,
+              "observacao": "Fundo de quitação"
+            }
+          ]
+        }
+      ],
+      "checklist": [
+        {
+          "id": "chk_2027_1",
+          "anoCalendario": 2027,
+          "titulo": "Informes de rendimentos (empregador / fontes pagadoras)",
+          "grupo": "Rendimentos",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_2",
+          "anoCalendario": 2027,
+          "titulo": "Informes bancários (saldos e aplicações em 31/12)",
+          "grupo": "Bancos e Investimentos",
+          "status": "em_andamento"
+        },
+        {
+          "id": "chk_2027_3",
+          "anoCalendario": 2027,
+          "titulo": "Informes de investimentos (corretoras e Tesouro Direto)",
+          "grupo": "Bancos e Investimentos",
+          "status": "em_andamento"
+        },
+        {
+          "id": "chk_2027_4",
+          "anoCalendario": 2027,
+          "titulo": "Rendimentos recebidos (salários, extras e aluguéis)",
+          "grupo": "Rendimentos",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_5",
+          "anoCalendario": 2027,
+          "titulo": "Despesas médicas (consultas, exames, hospitais, planos)",
+          "grupo": "Despesas Dedutíveis",
+          "status": "documento_pendente"
+        },
+        {
+          "id": "chk_2027_6",
+          "anoCalendario": 2027,
+          "titulo": "Despesas com educação (ensino regular titular/dependentes)",
+          "grupo": "Despesas Dedutíveis",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_7",
+          "anoCalendario": 2027,
+          "titulo": "Cadastro e validação de CPF de dependentes",
+          "grupo": "Família",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_8",
+          "anoCalendario": 2027,
+          "titulo": "Bens e direitos (imóveis, veículos e saldos)",
+          "grupo": "Patrimônio",
+          "status": "em_andamento"
+        },
+        {
+          "id": "chk_2027_9",
+          "anoCalendario": 2027,
+          "titulo": "Dívidas e ônus reais",
+          "grupo": "Patrimônio",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_10",
+          "anoCalendario": 2027,
+          "titulo": "Financiamentos imobiliários e de veículos",
+          "grupo": "Patrimônio",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_11",
+          "anoCalendario": 2027,
+          "titulo": "Doações efetuadas (comprovantes e CNPJ)",
+          "grupo": "Despesas Dedutíveis",
+          "status": "nao_iniciado"
+        },
+        {
+          "id": "chk_2027_12",
+          "anoCalendario": 2027,
+          "titulo": "Previdência privada (PGBL / VGBL)",
+          "grupo": "Bancos e Investimentos",
+          "status": "em_andamento"
+        },
+        {
+          "id": "chk_2027_13",
+          "anoCalendario": 2027,
+          "titulo": "Pensão alimentícia (decisão judicial / escritura)",
+          "grupo": "Família",
+          "status": "nao_aplicavel"
+        },
+        {
+          "id": "chk_2027_14",
+          "anoCalendario": 2027,
+          "titulo": "Aluguéis pagos ou recebidos (DIMOB / recibos)",
+          "grupo": "Patrimônio",
+          "status": "nao_aplicavel"
+        },
+        {
+          "id": "chk_2027_15",
+          "anoCalendario": 2027,
+          "titulo": "Compra e venda de bens no ano-calendário",
+          "grupo": "Patrimônio",
+          "status": "nao_aplicavel"
+        },
+        {
+          "id": "chk_2027_16",
+          "anoCalendario": 2027,
+          "titulo": "Impostos pagos e retidos na fonte (IRRF / Carnê-Leão)",
+          "grupo": "Impostos",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_17",
+          "anoCalendario": 2027,
+          "titulo": "Conferência de recibos pendentes sem CPF/CNPJ",
+          "grupo": "Auditoria Documental",
+          "status": "documento_pendente"
+        },
+        {
+          "id": "chk_2027_18",
+          "anoCalendario": 2027,
+          "titulo": "Conciliação de reembolsos médicos recebidos",
+          "grupo": "Auditoria Documental",
+          "status": "em_andamento"
+        },
+        {
+          "id": "chk_2027_19",
+          "anoCalendario": 2027,
+          "titulo": "Documentos de imóveis (matrícula, escritura, IPTU)",
+          "grupo": "Documentos",
+          "status": "concluido"
+        },
+        {
+          "id": "chk_2027_20",
+          "anoCalendario": 2027,
+          "titulo": "Documentos de veículos (CRLV, Renavam, IPVA)",
+          "grupo": "Documentos",
+          "status": "concluido"
+        }
+      ],
+      "documents": [
+        {
+          "id": "doc_1",
+          "anoCalendario": 2027,
+          "titulo": "Comprovante Quitação IPVA 2027",
+          "tipo": "Boleto Imposto",
+          "arquivoNome": "ipva_2027_quitado.pdf",
+          "dataReferencia": "2027-01-17",
+          "valor": 3420,
+          "vinculo": "Automóvel Sedan 2024",
+          "situacao": "validado"
+        },
+        {
+          "id": "doc_2",
+          "anoCalendario": 2027,
+          "titulo": "NFSe Consulta Pediatria — Lucas",
+          "tipo": "Nota Fiscal",
+          "arquivoNome": "nfse_pediatra_lucas.pdf",
+          "dataReferencia": "2027-02-18",
+          "valor": 450,
+          "vinculo": "Organizador IRPF",
+          "situacao": "validado"
+        },
+        {
+          "id": "doc_3",
+          "anoCalendario": 2027,
+          "titulo": "Recibo Fisioterapia (sem CNPJ)",
+          "tipo": "Recibo Médico",
+          "arquivoNome": "recibo_fisio_rascunho.pdf",
+          "dataReferencia": "2027-03-10",
+          "valor": 480,
+          "vinculo": "Organizador IRPF",
+          "situacao": "pendente_revisao"
+        }
+      ],
+      "taxRules": [
+        {
+          "anoCalendario": 2027,
+          "titulo": "Regras de Classificação Preliminar IRPF 2027",
+          "descricao": "Despesas médicas com identificação completa (CPF/CNPJ, registro profissional e beneficiário) e educação formal seguem parâmetros de conferência documental. Nenhuma despesa é garantida automaticamente como dedutível sem validação oficial.",
+          "ultimaAtualizacao": "2027-01-15",
+          "fonteReferencia": "Parâmetros Receita Federal / Bandeira Control (atualizável anualmente)"
+        }
+      ],
+      "auditLogs": [
+        {
+          "id": "aud_1",
+          "timestamp": "2027-03-14T08:05:00Z",
+          "entidade": "Organizador IRPF",
+          "acao": "criacao",
+          "resumo": "Registrada despesa médica com alerta de CNPJ pendente (Espaço Fisioterapia Bem-Estar)."
+        },
+        {
+          "id": "aud_2",
+          "timestamp": "2027-03-12T14:20:00Z",
+          "entidade": "Transação",
+          "acao": "criacao",
+          "resumo": "Lançada receita de consultoria TI no valor de R$ 1.950,00."
+        }
+      ],
+      "accessLogs": [
+        {
+          "id": "ac_1796143081652",
+          "timestamp": "2026-12-01T16:38:01.652Z",
+          "evento": "Acesso Demonstração 2027",
+          "detalhe": "Sessão iniciada com dados fictícios de demonstração."
+        },
+        {
+          "id": "ac_1",
+          "timestamp": "2027-03-15T08:30:00Z",
+          "evento": "Login realizado",
+          "detalhe": "Acesso autenticado via navegador (Ambiente Demonstração 2027)."
+        }
+      ]
+    }
+  }
+}

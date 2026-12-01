@@ -1,0 +1,6 @@
+{
+  "name": "Bandeira Control",
+  "description": "Aplicativo brasileiro de planejamento financeiro pessoal e familiar, controle de impostos e organizacao documental para o Imposto de Renda 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
